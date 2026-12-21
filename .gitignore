@@ -1,0 +1,9 @@
+node_modules/
+*.ndjson
+!example.ndjson
+*.tar
+*.tar.gz
+*.tgz
+*.ndjson.gz
+.env
+.env.*

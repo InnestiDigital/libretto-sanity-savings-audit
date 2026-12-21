@@ -1,0 +1,13 @@
+{
+  "name": "libretto-sanity-savings-audit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Count draft copies and estimate annual costs from a local Sanity NDJSON export",
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:InnestiDigital/libretto-sanity-savings-audit",
+  "engines": { "node": ">=22.13" },
+  "bin": { "libretto-sanity-savings-audit": "./cli.mjs" },
+  "files": ["cli.mjs", "inventory.mjs", "cost.mjs", "report.mjs", "example.ndjson"],
+  "scripts": { "test": "node --test *.test.mjs" }
+}

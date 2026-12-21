@@ -1,0 +1,6 @@
+{"_id":"drafts.catalogue.a","_type":"entry","name":"Summer proof","tags":["print","preview"]}
+{"_id":"catalogue.a","_type":"entry","name":"Spring proof","tags":["print"]}
+{"_id":"versions.launch.catalogue.a","_type":"entry","name":"Fall proof"}
+{"_id":"catalogue.b","_type":"entry","name":"Second edition"}
+{"_id":"drafts.catalogue.c","_type":"entry","name":"Editorial notes"}
+{"_id":"image-demo","_type":"sanity.imageAsset","metadata":{"width":1280}}
