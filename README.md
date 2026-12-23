@@ -2,6 +2,8 @@
 
 Inspect one extracted Sanity dataset and compare annual costs using your own assumptions. The command runs offline. It has no dependencies, makes no network requests and writes no files. The report contains aggregate counts and the costs you supplied. It omits record IDs, field names, document values and file paths.
 
+[Guide and runnable example](https://docs.librettocms.com/developers/libretto-sanity-savings-audit) · [Guida ed esempio in italiano](https://docs.librettocms.com/it/developers/libretto-sanity-savings-audit)
+
 ## Try it
 
 Use Node.js 22.13 or newer. Download and unpack the [release](https://github.com/InnestiDigital/libretto-sanity-savings-audit/releases) or clone the repository. Open a terminal in the extracted folder. No install step is needed.
